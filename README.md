@@ -1,5 +1,6 @@
 # **Week 7**
 ## Car Loan Calculator
+### Learn
 1. RM #,##0.00 <br>
 2. Dialog <br>
 3. double.parse // _loanAmount = double.parse(loanAmountCtrl.text);<br>
